@@ -403,3 +403,6 @@ a.card:hover .more svg{transform:translateX(3px)}
 .on-dark .ds-h1{color:#fff;margin:0 0 .5em}
 
 .mnav .btn.btn-primary{color:#fff}
+
+/* T-111: meniul desktop are 6 linkuri + CTA; compactare între 1000 și 1239px ca să rămână pe un rând */
+@media(min-width:1000px) and (max-width:1239px){.nav{margin-left:10px}.nav>a,.nav .dd>button{padding:10px 8px;font-size:.9rem}.hdr .wrap{gap:10px}.logo small{display:none}}
