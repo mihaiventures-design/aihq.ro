@@ -9,6 +9,8 @@
 - [Automatizari](https://aihq.ro/servicii/automatizari/): fluxuri repetitive preluate de agenti AI
 - [Asistent suport clienti](https://aihq.ro/servicii/asistent-suport/): raspunsuri automate verificate de un om
 - [Audit costuri AI](https://aihq.ro/servicii/audit-costuri-ai/): la cerere
+- [Solutii software custom](https://aihq.ro/servicii/software-custom/): prototip 290 EUR in 2 saptamani, proiecte de la 1.500 EUR
+- [Securitate cibernetica](https://aihq.ro/servicii/securitate-cibernetica/): audit 350 EUR, monitorizare de la 150 EUR/luna
 - [Preturi](https://aihq.ro/preturi/): pilot 125 EUR, abonament de la 75 EUR/luna
 
 ## Solutii pe domenii
