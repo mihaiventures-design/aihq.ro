@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://aihq.ro/sitemap.xml
