@@ -1,0 +1,31 @@
+# AI-HQ
+
+> Automatizari cu agenti AI pentru firme mici din Romania, facute de noi si verificate de un om. In romana, cu pret afisat si garantia pilotului de 2 saptamani (125 EUR, pret fix). PFA Barbu Mihai-Alexandru, CUI 47787750, mihaiventures@gmail.com.
+
+## Servicii
+
+- [AI-HQ: servicii si preturi](https://aihq.ro/): ce automatizam, cum functioneaza pilotul garantat, preturile afisate
+- [Evidenta facturilor](https://aihq.ro/servicii/evidenta-facturilor/): introducere automata, potrivire plati, rapoarte
+- [Automatizari](https://aihq.ro/servicii/automatizari/): fluxuri repetitive preluate de agenti AI
+- [Asistent suport clienti](https://aihq.ro/servicii/asistent-suport/): raspunsuri automate verificate de un om
+- [Audit costuri AI](https://aihq.ro/servicii/audit-costuri-ai/): la cerere
+- [Preturi](https://aihq.ro/preturi/): pilot 125 EUR, abonament de la 75 EUR/luna
+
+## Solutii pe domenii
+
+- [Clinici si cabinete medicale](https://aihq.ro/solutii/clinici/): programari si asistent FAQ pentru pacienti
+- [Cabinete de contabilitate](https://aihq.ro/solutii/contabili/): evidenta facturilor, curatare duplicate, rapoarte lunare
+- [Agentii imobiliare](https://aihq.ro/solutii/imobiliare/): anunturi RO/EN, cercetare de pret, raspunsuri clienti
+- [Agentii de turism](https://aihq.ro/solutii/turism/): descrieri pachete RO/EN, veghe de piata
+- [Magazine online](https://aihq.ro/solutii/magazine-online/): descrieri produse, raspunsuri standard, rapoarte vanzari
+- [Saloane](https://aihq.ro/solutii/saloane/): programari cu remindere, asistent FAQ
+
+## Unelte si demo-uri
+
+- [Registru facturi (demo)](https://facturi.aihq.ro/): potrivire automata plati-facturi
+- [Calculator penalitati de intarziere](https://penalitati.aihq.ro/): Legea 72/2013
+- [Unelte open source](https://unelte.aihq.ro/): gasitor de duplicate, organizator de facturi
+
+## Legal
+
+- [Politica de confidentialitate](https://aihq.ro/confidentialitate/)
