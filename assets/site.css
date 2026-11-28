@@ -401,3 +401,5 @@ a.card:hover .more svg{transform:translateX(3px)}
 @media(min-width:640px){.ds-sws{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){.ds-block{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;gap:32px}.ds-sws{grid-template-columns:repeat(5,1fr)}}
 .on-dark .ds-h1{color:#fff;margin:0 0 .5em}
+
+.mnav .btn.btn-primary{color:#fff}
