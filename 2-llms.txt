@@ -1,0 +1,11 @@
+# AI-HQ
+
+> Automatizari cu agenti AI pentru firme mici din Romania, facute de noi si verificate de un om. In romana, cu pret afisat si garantia pilotului de 2 saptamani (125 EUR, pret fix).
+
+## Servicii
+
+- [AI-HQ: servicii si preturi](https://aihq.ro/): ce automatizam, cum functioneaza pilotul garantat, preturile afisate
+
+## Legal
+
+- [Politica de confidentialitate](https://aihq.ro/confidentialitate.html)

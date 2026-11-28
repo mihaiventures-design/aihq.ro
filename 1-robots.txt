@@ -1,0 +1,28 @@
+# AI-HQ - aihq.ro
+# Toate paginile sunt accesibile crawlerilor.
+# Paginile /pentru/ (pagini personalizate de prospect) au meta noindex,nofollow
+# in pagina si nu apar in sitemap; nu le blocam aici, ca noindex sa poata fi citit.
+
+User-agent: *
+Allow: /
+
+# Crawleri AI (cautare/citare si antrenare) - permisi explicit
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+Sitemap: https://aihq.ro/sitemap.xml
