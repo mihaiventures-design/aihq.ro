@@ -1,10 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aihq.ro/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://aihq.ro/solutii/clinici.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://aihq.ro/solutii/contabili.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://aihq.ro/solutii/imobiliare.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://aihq.ro/solutii/turism.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://aihq.ro/solutii/magazine-online.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://aihq.ro/solutii/saloane.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority></url>
+  <url><loc>https://aihq.ro/servicii/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/servicii/evidenta-facturilor/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/servicii/automatizari/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/servicii/asistent-suport/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/servicii/audit-costuri-ai/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/solutii/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/solutii/clinici/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/solutii/contabili/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/solutii/imobiliare/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/solutii/turism/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/solutii/magazine-online/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/solutii/saloane/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/proiecte/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/preturi/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/blog/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/blog/introducere-manuala-facturi/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/blog/potrivire-plati-facturi-extras/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/blog/cat-costa-automatizarea-ai/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/despre/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/contact/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/confidentialitate/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
 </urlset>
