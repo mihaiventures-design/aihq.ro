@@ -30,20 +30,50 @@ const CONFIG = {
 };
 </script>
 
-<!-- GA4 ACTIV — proprietatea "AI-HQ Website" (cont mihaiventures@gmail.com).
-     Echipa SEO actualizează URL-ul streamului când domeniul aihq.ro e live. -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-KM5EGLHFLX"></script>
+<!-- GA4 (G-KM5EGLHFLX) — GDPR/ePrivacy: biblioteca se încarcă NUMAI după
+     consimțământul vizitatorului (banner jos). Fără accept, nu se trimite nimic.
+     Echipa SEO actualizează URL-ul streamului când domeniul e live. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-KM5EGLHFLX');
-</script>
-<script>
-  // Evenimente GA4 (funcționează după activarea snippet-ului de mai sus)
-  function trackEvent(name, params) {
-    if (window.gtag) gtag('event', name, params || {});
+  function trackEvent(name, params) { gtag('event', name, params || {}); }
+
+  function loadGA4() {
+    if (window.__ga4Loaded) return;
+    window.__ga4Loaded = true;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-KM5EGLHFLX';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-KM5EGLHFLX');
   }
+
+  (function cookieConsent() {
+    var KEY = 'aihq_consent_analytics';
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved === 'accept') { loadGA4(); return; }
+    if (saved === 'refuz') return;
+    document.addEventListener('DOMContentLoaded', function () {
+      var bar = document.createElement('div');
+      bar.id = 'cookie-banner';
+      bar.setAttribute('role', 'dialog');
+      bar.setAttribute('aria-label', 'Consimțământ cookie-uri');
+      bar.innerHTML = '<p>Folosim cookie-uri de analiză (Google Analytics) ca să înțelegem cum este folosit site-ul. Nu folosim cookie-uri de publicitate. <a href="/confidentialitate.html">Detalii în pagina de confidențialitate</a>.</p>' +
+        '<div class="cookie-btns"><button id="cookie-accept" type="button">Accept</button><button id="cookie-refuse" type="button">Refuz</button></div>';
+      document.body.appendChild(bar);
+      document.getElementById('cookie-accept').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'accept'); } catch (e) {}
+        bar.remove();
+        loadGA4();
+      });
+      document.getElementById('cookie-refuse').addEventListener('click', function () {
+        try { localStorage.setItem(KEY, 'refuz'); } catch (e) {}
+        bar.remove();
+      });
+    });
+  })();
 </script>
 
 <script type="application/ld+json" id="ld-organization"></script>
@@ -72,6 +102,14 @@ const CONFIG = {
   form button { padding: 14px; background: var(--ink); color: #fff; border: 0; border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer; }
   ul { padding-left: 20px; } li { margin: 6px 0; }
   footer { margin-top: 56px; font-size: 0.85rem; color: var(--ink2); border-top: 1px solid var(--hair); padding-top: 16px; }
+  footer a { color: inherit; }
+  #cookie-banner { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000; background: #fff; color: var(--ink); border: 1px solid var(--hair); border-radius: 12px; padding: 14px 16px; display: flex; gap: 14px; align-items: center; flex-wrap: wrap; box-shadow: 0 8px 30px rgba(0,0,0,.18); font-size: 0.9rem; }
+  #cookie-banner p { margin: 0; flex: 1 1 300px; }
+  #cookie-banner a { color: inherit; }
+  #cookie-banner .cookie-btns { display: flex; gap: 8px; }
+  #cookie-banner button { cursor: pointer; border-radius: 8px; padding: 8px 18px; font-size: 0.9rem; border: 1px solid transparent; font: inherit; }
+  #cookie-accept { background: var(--teal); color: #fff; font-weight: 600; }
+  #cookie-refuse { background: transparent; color: var(--ink2); border-color: var(--hair); }
 </style>
 </head>
 <body>
@@ -131,7 +169,7 @@ const CONFIG = {
     <button type="submit">Trimite cererea de pilot</button>
   </form>
 
-  <footer>© AI-HQ · <span id="contact-mail"></span></footer>
+  <footer>© AI-HQ · <span id="contact-mail"></span> · <a href="/confidentialitate.html">Confidențialitate</a></footer>
 </main>
 
 <script>
