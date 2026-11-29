@@ -5,9 +5,9 @@
 @font-face{font-family:"Jakarta";font-style:normal;font-display:swap;font-weight:200 800;src:url(/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 
 :root{
-  --bg:#f6f7fb; --surface:#fff; --ink:#0b1222; --ink-2:#465166; --ink-3:#7a8497; --line:#e3e7ef; --line-2:#eef1f6;
+  --bg:#f6f7fb; --surface:#fff; --ink:#0b1222; --ink-2:#465166; --ink-3:#5f6a7d; --line:#e3e7ef; --line-2:#eef1f6;
   --night:#070b18; --night-2:#0e1530; --night-line:rgba(255,255,255,.09);
-  --teal:#12b5a5; --teal-d:#0b8f83; --teal-50:#e7f8f5; --indigo:#5b5ff5; --indigo-50:#eef0ff; --amber:#f2a93b; --amber-50:#fff5e6; --rose:#e5566d; --rose-50:#fdecef;
+  --teal:#12b5a5; --teal-d:#087a70; --teal-50:#e7f8f5; --indigo:#5b5ff5; --indigo-50:#eef0ff; --amber:#f2a93b; --amber-50:#fff5e6; --rose:#e5566d; --rose-50:#fdecef;
   --grad:linear-gradient(120deg,#19d3bf 0%,#5b8cff 55%,#8b5cf6 100%);
   --r-s:10px; --r:16px; --r-l:24px;
   --sh-1:0 1px 2px rgba(11,18,34,.06),0 1px 1px rgba(11,18,34,.04);
