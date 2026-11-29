@@ -7,7 +7,7 @@
 :root{
   --bg:#f6f7fb; --surface:#fff; --ink:#0b1222; --ink-2:#465166; --ink-3:#5f6a7d; --line:#e3e7ef; --line-2:#eef1f6;
   --night:#070b18; --night-2:#0e1530; --night-line:rgba(255,255,255,.09);
-  --teal:#12b5a5; --teal-d:#087a70; --teal-50:#e7f8f5; --indigo:#5b5ff5; --indigo-50:#eef0ff; --amber:#f2a93b; --amber-50:#fff5e6; --rose:#e5566d; --rose-50:#fdecef;
+  --teal:#12b5a5; --teal-d:#087a70; --teal-50:#e7f8f5; --indigo:#5b5ff5; --indigo-50:#eef0ff; --indigo-d:#4f53e6; --amber:#f2a93b; --amber-50:#fff5e6; --rose:#e5566d; --rose-50:#fdecef; --rose-d:#b8334a;
   --grad:linear-gradient(120deg,#19d3bf 0%,#5b8cff 55%,#8b5cf6 100%);
   --r-s:10px; --r:16px; --r-l:24px;
   --sh-1:0 1px 2px rgba(11,18,34,.06),0 1px 1px rgba(11,18,34,.04);
@@ -191,7 +191,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--sh-2);border-color:#d3d
 a.card:hover .more svg{transform:translateX(3px)}
 .card .ico{width:48px;height:48px;border-radius:14px}.card .ico svg{width:24px;height:24px}
 .card .tag{position:absolute;top:20px;right:20px;font-size:.72rem;font-weight:650;padding:4px 10px;border-radius:999px;background:var(--bg);color:var(--ink-2)}
-.tag.live{background:var(--teal-50);color:var(--teal-d)}.tag.soon{background:var(--amber-50);color:#a35f00}.tag.beta{background:var(--indigo-50);color:var(--indigo)}
+.tag.live{background:var(--teal-50);color:var(--teal-d)}.tag.soon{background:var(--amber-50);color:#a35f00}.tag.beta{background:var(--indigo-50);color:var(--indigo-d)}
 .svc-card{padding:0;overflow:hidden;display:flex!important;flex-direction:column}
 .svc-card .art{height:150px;background:linear-gradient(160deg,#f2f5fb,#e9eef8);border-bottom:1px solid var(--line);display:grid;place-items:center;position:relative;overflow:hidden}
 .svc-card .art svg{width:100%;height:100%}
@@ -245,10 +245,10 @@ a.card:hover .more svg{transform:translateX(3px)}
 .mock th{text-align:left;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);font-weight:550;padding:8px 10px;background:#fbfcfe}
 .mock td{padding:10px;border-top:1px solid var(--line-2);vertical-align:top}
 .mock .scroll{overflow-x:auto}
-.lm .st.ok{background:var(--teal-50);color:var(--teal-d)}.lm .st.part{background:var(--amber-50);color:#a35f00}.lm .st.no{background:var(--rose-50);color:var(--rose)}
+.lm .st.ok{background:var(--teal-50);color:var(--teal-d)}.lm .st.part{background:var(--amber-50);color:#a35f00}.lm .st.no{background:var(--rose-50);color:var(--rose-d)}
 .lang{display:grid;gap:10px}
 .lang div{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.lang em{font-style:normal;display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:6px;background:var(--indigo-50);color:var(--indigo);margin-bottom:6px}
+.lang em{font-style:normal;display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:6px;background:var(--indigo-50);color:var(--indigo-d);margin-bottom:6px}
 .ba{display:grid;gap:10px}.ba div{border-radius:14px;padding:12px 14px;border:1px dashed var(--line)}.ba div+div{border:1px solid var(--teal);background:var(--teal-50)}
 .ba em{font-style:normal;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);display:block;margin-bottom:4px}
 .flow{display:grid;gap:8px}
@@ -271,7 +271,7 @@ a.card:hover .more svg{transform:translateX(3px)}
 .plan .badge{position:absolute;top:-12px;left:22px;background:var(--grad);color:#fff;font-size:.72rem;font-weight:700;padding:5px 11px;border-radius:999px;letter-spacing:.02em}
 .plan h3{margin:0 0 6px;font-size:1.08rem}
 .plan .desc{font-size:.9rem;color:var(--ink-3);min-height:3em}
-.plan.hot .desc{color:#a7b1c9}
+.plan.hot .desc{color:#a7b1c9}.plan.hot .amt small{color:#a7b1c9}
 .plan .amt{font:780 2.3rem/1 var(--f-head);letter-spacing:-.04em;margin:14px 0 4px;color:var(--ink)}
 .plan .amt small{font:500 .9rem var(--f-body);letter-spacing:0;color:var(--ink-3)}
 .plan ul{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:9px;font-size:.9rem}
