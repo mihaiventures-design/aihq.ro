@@ -15,11 +15,14 @@
   <url><loc>https://aihq.ro/solutii/saloane/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://aihq.ro/proiecte/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://aihq.ro/preturi/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-  <url><loc>https://aihq.ro/blog/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/blog/</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
   <url><loc>https://aihq.ro/blog/introducere-manuala-facturi/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
   <url><loc>https://aihq.ro/blog/potrivire-plati-facturi-extras/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
-  <url><loc>https://aihq.ro/blog/cat-costa-automatizarea-ai/</loc><lastmod>2026-11-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/blog/cat-costa-automatizarea-ai/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aihq.ro/blog/jurnal-tva-automat/</loc><lastmod>2026-11-29</lastmod><priority>0.6</priority></url>
   <url><loc>https://aihq.ro/despre/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://aihq.ro/contact/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
   <url><loc>https://aihq.ro/confidentialitate/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
-<url><loc>https://aihq.ro/servicii/software-custom/</loc></url><url><loc>https://aihq.ro/servicii/securitate-cibernetica/</loc></url></urlset>
+  <url><loc>https://aihq.ro/servicii/software-custom/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+  <url><loc>https://aihq.ro/servicii/securitate-cibernetica/</loc><lastmod>2026-11-28</lastmod><priority>0.8</priority></url>
+</urlset>
